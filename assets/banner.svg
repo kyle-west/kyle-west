@@ -4,10 +4,10 @@
   <style>
     .star { fill: #1fe187; opacity: .37; animation: twinkle 9s ease-in-out infinite; }
     .pad { stroke: #1fe187; fill: #1fe187; }
-    .target { animation: padflash 16s linear infinite; }
-    .lander { animation: descend 16s linear infinite; }
-    .craft { stroke: #1fe187; animation: craft 16s infinite; }
-    .burn { opacity: 0; animation: burn 16s infinite; }
+    .target { animation: padflash 32s linear infinite; }
+    .lander { animation: descend 32s linear infinite; }
+    .craft { stroke: #1fe187; animation: craft 32s infinite; }
+    .burn { opacity: 0; animation: burn 32s infinite; }
     .flame { animation: flicker .16s steps(2) infinite; }
     .spark { fill: #0ea9f1; animation: spray .5s linear infinite; }
     @keyframes twinkle { 0%, 100% { opacity: .22 } 50% { opacity: .52 } }
