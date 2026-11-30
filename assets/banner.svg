@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Kyle West</title>
+  <desc id="desc">Spend time with people. Learn new perspectives. Create inclusive experiences. A small lunar lander drifts down toward the moon.</desc>
+  <style>
+    text { font-family: "DM Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .name { fill: #fff; font-size: 64px; font-weight: 500; letter-spacing: -1px; }
+    .line { font-size: 22px; }
+    .meta { fill: #8b8d9c; font-size: 16px; letter-spacing: 1px; }
+    .gold { fill: #ffc857; }
+    .green { fill: #1fe187; }
+    .cyan { fill: #0ea9f1; }
+    .magenta { fill: #cca0fe; }
+    .star { fill: #fff; animation: twinkle 4s ease-in-out infinite; }
+    .s2 { animation-delay: -1.3s; }
+    .s3 { animation-delay: -2.6s; }
+    .lander { animation: drift 6s ease-in-out infinite; }
+    .flame { transform-origin: 1040px 150px; animation: flicker 0.18s steps(2) infinite alternate; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes twinkle { 0%, 100% { opacity: .9 } 50% { opacity: .2 } }
+    @keyframes drift { 0%, 100% { transform: translate(0, 0) } 50% { transform: translate(-6px, 14px) } }
+    @keyframes flicker { from { transform: scaleY(1) } to { transform: scaleY(.6) } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) {
+      .star, .lander, .flame, .cursor { animation: none; }
+    }
+  </style>
+
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea9f1" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#0ea9f1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="moonClip"><circle cx="1060" cy="420" r="230"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="320" rx="16" fill="#22232d"/>
+
+  <!-- stars -->
+  <g>
+    <circle class="star" cx="760" cy="48" r="1.6"/>
+    <circle class="star s2" cx="842" cy="112" r="1.2"/>
+    <circle class="star s3" cx="905" cy="34" r="1.8"/>
+    <circle class="star" cx="1182" cy="62" r="1.4"/>
+    <circle class="star s2" cx="1230" cy="140" r="1.1"/>
+    <circle class="star s3" cx="968" cy="96" r="1.2"/>
+    <circle class="star s2" cx="1120" cy="28" r="1.5"/>
+    <circle class="star" cx="700" cy="150" r="1"/>
+    <circle class="star s3" cx="1250" cy="24" r="1.2"/>
+  </g>
+
+  <!-- moon -->
+  <circle cx="1060" cy="420" r="300" fill="url(#glow)"/>
+  <circle cx="1060" cy="420" r="230" fill="#2e3040"/>
+  <g clip-path="url(#moonClip)" fill="#262735">
+    <circle cx="960" cy="250" r="26"/>
+    <circle cx="1130" cy="232" r="16"/>
+    <circle cx="1210" cy="290" r="34"/>
+    <circle cx="1030" cy="300" r="12"/>
+    <circle cx="890" cy="310" r="18"/>
+  </g>
+  <circle cx="1060" cy="420" r="230" fill="none" stroke="#1fe187" stroke-opacity=".5" stroke-width="2"/>
+
+  <!-- lander -->
+  <g class="lander">
+    <path class="flame" d="M1032 150 L1040 178 L1048 150 Z" fill="#ffc857"/>
+    <rect x="1024" y="118" width="32" height="26" rx="5" fill="#cca0fe"/>
+    <rect x="1033" y="125" width="14" height="10" rx="2" fill="#22232d"/>
+    <path d="M1026 144 L1016 160 M1054 144 L1064 160 M1012 160 h8 M1060 160 h8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="1030" y="144" width="20" height="6" rx="1" fill="#8b8d9c"/>
+  </g>
+
+  <!-- copy -->
+  <text class="meta" x="64" y="76">~/kyle-west <tspan class="green">$</tspan> whoami</text>
+  <text class="name" x="60" y="150">Kyle West<tspan class="green cursor">_</tspan></text>
+  <text class="line" x="64" y="200"><tspan class="gold">Spend time with people.</tspan></text>
+  <text class="line" x="64" y="232"><tspan class="green">Learn new perspectives.</tspan></text>
+  <text class="line" x="64" y="264"><tspan class="cyan">Create inclusive experiences.</tspan></text>
+</svg>
