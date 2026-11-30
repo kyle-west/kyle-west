@@ -5,7 +5,7 @@
     .star { fill: #1fe187; opacity: .37; animation: twinkle 9s ease-in-out infinite; }
     .pad { stroke: #1fe187; fill: #1fe187; }
     .target { animation: padflash 16s linear infinite; }
-    .lander { animation: descend 16s infinite; }
+    .lander { animation: descend 16s linear infinite; }
     .craft { stroke: #1fe187; animation: craft 16s infinite; }
     .burn { opacity: 0; animation: burn 16s infinite; }
     .flame { animation: flicker .16s steps(2) infinite; }
@@ -13,11 +13,69 @@
     .hud { animation: blink 1.43s steps(1) infinite; }
     @keyframes twinkle { 0%, 100% { opacity: .22 } 50% { opacity: .52 } }
     @keyframes descend {
-      0% { transform: translate(636.3px, -24px) rotate(0deg); animation-timing-function: linear; }
-      45% { transform: translate(636.3px, 249.9px) rotate(0deg); animation-timing-function: ease-in-out; }
-      58% { transform: translate(654.2px, 274.3px) rotate(8deg); animation-timing-function: ease-out; }
-      72%, 90% { transform: translate(672px, 298.7px) rotate(0deg); opacity: 1; }
-      96%, 100% { transform: translate(672px, 298.7px); opacity: 0; }
+      0% { transform: translate(496.7px, -40px) rotate(0.6deg); }
+      1.2% { transform: translate(498.7px, -25.6px) rotate(4.5deg); }
+      2.4% { transform: translate(505.1px, -12.7px) rotate(8.9deg); }
+      3.6% { transform: translate(515px, -2.5px) rotate(11.8deg); }
+      4.8% { transform: translate(526.6px, 5.3px) rotate(13.1deg); }
+      6% { transform: translate(539px, 11.4px) rotate(13.6deg); }
+      7.2% { transform: translate(551.7px, 16.5px) rotate(13.7deg); }
+      8.4% { transform: translate(564.3px, 21.1px) rotate(13.6deg); }
+      9.6% { transform: translate(576.8px, 25.6px) rotate(13.3deg); }
+      10.8% { transform: translate(588.9px, 30.3px) rotate(12.9deg); }
+      12% { transform: translate(600.6px, 35.5px) rotate(12.3deg); }
+      13.2% { transform: translate(611.6px, 41.7px) rotate(11.3deg); }
+      14.4% { transform: translate(621.5px, 49.3px) rotate(9.6deg); }
+      15.6% { transform: translate(629.3px, 58.6px) rotate(7deg); }
+      16.8% { transform: translate(634.3px, 69.5px) rotate(3.7deg); }
+      18% { transform: translate(636.2px, 81.1px) rotate(0.8deg); }
+      19.2% { transform: translate(636.3px, 92.7px) rotate(0deg); }
+      20.4% { transform: translate(636.3px, 104.1px) rotate(0deg); }
+      21.6% { transform: translate(636.3px, 115.2px) rotate(0deg); }
+      22.8% { transform: translate(636.3px, 126.2px) rotate(0deg); }
+      24% { transform: translate(636.3px, 137px) rotate(0deg); }
+      25.2% { transform: translate(636.3px, 147.5px) rotate(0deg); }
+      26.4% { transform: translate(636.3px, 157.8px) rotate(0deg); }
+      27.6% { transform: translate(636.3px, 167.9px) rotate(0deg); }
+      28.8% { transform: translate(636.3px, 177.8px) rotate(0deg); }
+      30% { transform: translate(636.3px, 187.5px) rotate(0deg); }
+      31.2% { transform: translate(636.3px, 197px) rotate(0deg); }
+      32.4% { transform: translate(636.3px, 206.2px) rotate(0deg); }
+      33.6% { transform: translate(636.3px, 215.2px) rotate(0deg); }
+      34.8% { transform: translate(636.4px, 224px) rotate(0.7deg); }
+      36% { transform: translate(637.9px, 232.5px) rotate(2.4deg); }
+      37.2% { transform: translate(640.9px, 240.2px) rotate(4.1deg); }
+      38.4% { transform: translate(645.5px, 246.9px) rotate(5.5deg); }
+      39.6% { transform: translate(651px, 252.5px) rotate(6.4deg); }
+      40.8% { transform: translate(657.2px, 257.1px) rotate(6.8deg); }
+      42% { transform: translate(663.5px, 260.9px) rotate(6.9deg); }
+      43.2% { transform: translate(670px, 264.1px) rotate(6.9deg); }
+      44.4% { transform: translate(676.3px, 267px) rotate(6.8deg); }
+      45.6% { transform: translate(682.5px, 269.6px) rotate(6.6deg); }
+      46.8% { transform: translate(688.5px, 272px) rotate(6.4deg); }
+      48% { transform: translate(694.3px, 274.4px) rotate(6.1deg); }
+      49.2% { transform: translate(699.8px, 276.8px) rotate(5.8deg); }
+      50.4% { transform: translate(704.9px, 279.3px) rotate(5.4deg); }
+      51.6% { transform: translate(709.8px, 281.8px) rotate(5.1deg); }
+      52.8% { transform: translate(714.3px, 284.5px) rotate(4.7deg); }
+      54% { transform: translate(718.4px, 287.3px) rotate(4.2deg); }
+      55.2% { transform: translate(722.1px, 290.3px) rotate(3.7deg); }
+      56.4% { transform: translate(725.3px, 293.4px) rotate(3.2deg); }
+      57.6% { transform: translate(728px, 296.6px) rotate(2.7deg); }
+      58.8% { transform: translate(730.2px, 299.9px) rotate(2.1deg); }
+      60% { transform: translate(732px, 303.1px) rotate(1.7deg); }
+      61.2% { transform: translate(733.3px, 306.2px) rotate(1.2deg); }
+      62.4% { transform: translate(734.3px, 309.1px) rotate(0.9deg); }
+      63.6% { transform: translate(735px, 311.8px) rotate(0.6deg); }
+      64.8% { transform: translate(735.4px, 314.2px) rotate(0.4deg); }
+      66% { transform: translate(735.7px, 316.4px) rotate(0.2deg); }
+      67.2% { transform: translate(735.9px, 318.3px) rotate(0.1deg); }
+      68.4% { transform: translate(736px, 319.8px) rotate(0.1deg); }
+      69.6% { transform: translate(736px, 320.9px) rotate(0deg); }
+      70.8% { transform: translate(736px, 321.7px) rotate(0deg); }
+      72% { transform: translate(736px, 322px) rotate(0deg); }
+      90% { transform: translate(736px, 322px); opacity: 1; }
+      96%, 100% { transform: translate(736px, 322px); opacity: 0; }
     }
     @keyframes craft { 0%, 71.9% { stroke: #0ea9f1; } 72%, 100% { stroke: #1fe187; } }
     @keyframes burn { 0%, 71.9% { opacity: 1; } 72%, 100% { opacity: 0; } }
@@ -45,11 +103,11 @@
 
       <path d="M327.8 196.6L314.6 196.6L314.6 109.8L327.8 109.8L327.8 149.5L358.5 109.8L374.8 109.8L340.8 152.9L340.8 153.6L375.5 196.6L358.9 196.6L327.8 157.7L327.8 196.6ZM411.2 223.9L397.3 223.9L412.0 191.6L408.4 191.6L384.4 135.1L398.7 135.1L417.0 180.1L436.5 135.1L450.3 135.1L411.2 223.9ZM516.9 196.6L462.4 196.6L462.4 185.2L483.0 185.2L483.0 122.9Q483.0 118.8 479.0 118.8L479.0 118.8L464.2 118.8L464.2 107.4L481.4 107.4Q488.6 107.4 492.4 111.1Q496.2 114.9 496.2 122.1L496.2 122.1L496.2 185.2L516.9 185.2L516.9 196.6ZM566.3 198.1L566.3 198.1Q557.4 198.1 550.6 194.1Q543.8 190.1 539.9 182.9Q536.1 175.7 536.1 166.1L536.1 166.1Q536.1 156.5 539.9 149.1Q543.7 141.8 550.5 137.7Q557.4 133.6 566.5 133.6L566.5 133.6Q575.4 133.6 581.8 137.7Q588.3 141.7 591.8 148.4Q595.4 155.1 595.4 163.2L595.4 163.2Q595.4 164.4 595.4 165.8Q595.4 167.3 595.2 169.0L595.2 169.0L549.0 169.0Q549.6 177.5 554.6 181.9Q559.5 186.3 566.2 186.3L566.2 186.3Q572.0 186.3 575.5 183.9Q578.9 181.5 580.5 177.3L580.5 177.3L593.7 177.3Q591.5 186.1 584.4 192.1Q577.4 198.1 566.3 198.1ZM566.3 145.1L566.3 145.1Q560.3 145.1 555.6 148.7Q550.8 152.4 549.5 158.9L549.5 158.9L582.2 158.9Q581.7 152.7 577.4 148.9Q573.0 145.1 566.3 145.1ZM704.5 196.6L689.2 196.6L677.3 109.8L690.1 109.8L697.3 173.0L708.0 109.8L720.8 109.8L731.5 173.0L738.7 109.8L751.5 109.8L739.6 196.6L724.3 196.6L714.4 135.3L704.5 196.6ZM789.5 198.1L789.5 198.1Q780.6 198.1 773.8 194.1Q767.0 190.1 763.1 182.9Q759.3 175.7 759.3 166.1L759.3 166.1Q759.3 156.5 763.1 149.1Q766.9 141.8 773.7 137.7Q780.6 133.6 789.7 133.6L789.7 133.6Q798.6 133.6 805.0 137.7Q811.5 141.7 815.0 148.4Q818.6 155.1 818.6 163.2L818.6 163.2Q818.6 164.4 818.6 165.8Q818.6 167.3 818.4 169.0L818.4 169.0L772.2 169.0Q772.8 177.5 777.8 181.9Q782.7 186.3 789.4 186.3L789.4 186.3Q795.2 186.3 798.7 183.9Q802.1 181.5 803.7 177.3L803.7 177.3L816.9 177.3Q814.7 186.1 807.6 192.1Q800.6 198.1 789.5 198.1ZM789.5 145.1L789.5 145.1Q783.5 145.1 778.8 148.7Q774.0 152.4 772.7 158.9L772.7 158.9L805.4 158.9Q804.9 152.7 800.6 148.9Q796.2 145.1 789.5 145.1ZM863.7 198.1L863.7 198.1Q851.5 198.1 844.4 192.4Q837.2 186.7 836.2 177.3L836.2 177.3L849.7 177.3Q850.4 181.6 854.1 184.4Q857.7 187.1 863.8 187.1L863.8 187.1Q869.6 187.1 872.8 184.7Q876.0 182.3 876.0 179.0L876.0 179.0Q876.0 174.3 872.2 172.6Q868.4 170.8 861.1 170.0L861.1 170.0Q854.8 169.2 849.6 167.1Q844.5 164.9 841.5 161.1Q838.5 157.3 838.5 151.6L838.5 151.6Q838.5 143.6 844.8 138.6Q851.2 133.6 862.5 133.6L862.5 133.6Q873.7 133.6 879.9 138.7Q886.1 143.8 887.1 152.6L887.1 152.6L874.5 152.6Q874.0 148.9 870.6 146.7Q867.3 144.6 862.3 144.6L862.3 144.6Q857.2 144.6 854.3 146.5Q851.3 148.4 851.3 151.5L851.3 151.5Q851.3 158.2 865.7 159.7L865.7 159.7Q872.5 160.4 877.8 162.2Q883.2 164.0 886.3 167.8Q889.4 171.6 889.4 178.4L889.4 178.4Q889.5 184.0 886.2 188.5Q882.9 192.9 877.1 195.5Q871.4 198.1 863.7 198.1ZM961.8 196.6L944.3 196.6Q935.2 196.6 929.9 192.2Q924.6 187.8 924.6 176.6L924.6 176.6L924.6 146.3L909.1 146.3L909.1 135.1L918.3 135.1Q924.6 135.1 925.7 128.9L925.7 128.9L927.6 119.0L937.7 119.0L937.7 135.1L962.0 135.1L962.0 146.3L937.7 146.3L937.7 176.3Q937.7 181.1 939.9 183.1Q942.1 185.0 947.4 185.0L947.4 185.0L961.8 185.0L961.8 196.6Z" fill="#1fe187" stroke="#1fe187" stroke-width="2.4" stroke-linejoin="round" opacity=".92" filter="url(#glow14)"/>
 
-      <path d="M0 344.5 L64 343.3 L128 313.4 L192 351.6 L256 351.6 L320 346.6 L384 334 L448 325.8 L512 305.3 L576 310.7 L640 318.7 L704 318.7 L768 325.3 L832 339.4 L896 334.3 L960 331.3 L1024 340.1 L1088 354.3 L1152 350.7 L1216 361 L1280 313.6 L1280 380 L0 380 Z" fill="#fff" fill-opacity=".02"/>
-      <g filter="url(#glow5)"><path d="M0 344.5 L64 343.3 L128 313.4 L192 351.6 L256 351.6 L320 346.6 L384 334 L448 325.8 L512 305.3 L576 310.7 L640 318.7 L704 318.7 L768 325.3 L832 339.4 L896 334.3 L960 331.3 L1024 340.1 L1088 354.3 L1152 350.7 L1216 361 L1280 313.6" fill="none" stroke="#1fe187" stroke-width="1.4" stroke-opacity=".7"/></g>
-      <g filter="url(#glow8)"><g class="pad"><path d="M192 351.6 H256" stroke-width="3"/><rect x="191" y="346.6" width="2" height="5"/><rect x="255" y="346.6" width="2" height="5"/></g><g class="pad target"><path d="M640 318.7 H704" stroke-width="3"/><rect x="639" y="313.7" width="2" height="5"/><rect x="703" y="313.7" width="2" height="5"/></g></g>
+      <path d="M0 344.5 L64 343.3 L128 313.4 L192 351.6 L256 351.6 L320 346.6 L384 334 L448 325.8 L512 305.3 L576 310.7 L640 318.9 L704 342 L768 342 L832 339.4 L896 334.3 L960 331.3 L1024 340.1 L1088 354.3 L1152 350.7 L1216 361 L1280 313.6 L1280 380 L0 380 Z" fill="#fff" fill-opacity=".02"/>
+      <g filter="url(#glow5)"><path d="M0 344.5 L64 343.3 L128 313.4 L192 351.6 L256 351.6 L320 346.6 L384 334 L448 325.8 L512 305.3 L576 310.7 L640 318.9 L704 342 L768 342 L832 339.4 L896 334.3 L960 331.3 L1024 340.1 L1088 354.3 L1152 350.7 L1216 361 L1280 313.6" fill="none" stroke="#1fe187" stroke-width="1.4" stroke-opacity=".7"/></g>
+      <g filter="url(#glow8)"><g class="pad"><path d="M192 351.6 H256" stroke-width="3"/><rect x="191" y="346.6" width="2" height="5"/><rect x="255" y="346.6" width="2" height="5"/></g><g class="pad target"><path d="M704 342 H768" stroke-width="3"/><rect x="703" y="337" width="2" height="5"/><rect x="767" y="337" width="2" height="5"/></g></g>
 
-      <g class="lander" transform="translate(672 298.7)">
+      <g class="lander" transform="translate(736 322)">
         <g transform="scale(2)" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow8)">
           <g class="burn">
             <path class="flame" d="M-3 3 L0 13 L3 3" stroke="#1fe187"/>
