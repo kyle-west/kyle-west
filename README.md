@@ -10,11 +10,11 @@
   <a href="https://bsky.app/profile/kylewestcs.bsky.social"><img alt="Bluesky" src="https://img.shields.io/badge/bluesky-22232d?style=for-the-badge&logo=bluesky&logoColor=0ea9f1"></a>
 </p>
 
-## 👋 Hey, I'm Kyle
+## 👋 Howdy, I'm Kyle West
 
-I'm a Computer Scientist who builds web interfaces that are **understandable, accessible, and delightful** for everyone to use. I work on Design Systems, Accessibility, Mobile Web, and React, and I care deeply that a UI works for _all_ users, regardless of physical ability, device, or where in the world they are.
+I'm a Computer Scientist who builds web interfaces that are **understandable, accessible, and delightful** for everyone to use. I work on Design Systems, Accessibility, Mobile Web, and React. I care deeply that a UI works for _all_ users, regardless of physical ability, device, or where in the world they are.
 
-- 🌳 Software Engineer at [**FamilySearch**](https://www.familysearch.org), so most of my day job lives in private repos
+- 🌳 Staff Software Engineer at [FamilySearch](https://www.familysearch.org), so most of my work lives in private repos
 - 🎤 [React Summit](https://reactsummit.com) speaker, and on the program committee for the [US](https://reactsummit.us/#committee) and [Asia](https://reactsummit.asia/#committee) conferences
 - 🐧 Linux person. Top languages: JavaScript, C++, Python, shell, and Emacs Lisp
 - 🍰 Open to speaking opportunities. I accept payment in the form of cake.
@@ -23,7 +23,7 @@ I'm a Computer Scientist who builds web interfaces that are **understandable, ac
 
 | | Talk | |
 | :-- | :-- | :-- |
-| **React Summit**<br><sub>New York · 2026</sub> | **What it means to scale your frontend** | [Watch](https://kylewest.dev/talk/rs26) · [Slides](https://kylewest.dev/slides/rs26) |
+| **React Summit**<br><sub>New York · 2026</sub> | **What it means to scale your frontend**<br><sub>Come learn what barriers exist between the applications you are building today and tomorrow's users.</sub> | [Watch](https://kylewest.dev/talk/rs26) · [Slides](https://kylewest.dev/slides/rs26) |
 | **React Summit**<br><sub>Amsterdam · 2025</sub> | **My heart is in the right place, but the DOM isn't**<br><sub>Real-world horror stories of accessibility gone wrong.</sub> | [Watch](https://kylewest.dev/talk/rs25) · [Slides](https://kylewest.dev/slides/rs25) |
 | **Meetups & more** | Talks on the web platform, accessibility, and dev tooling | [Browse all →](https://slides.kylewest.dev) |
 
@@ -76,9 +76,9 @@ Pulls build data from many repos and puts it all on one screen.
 
 ## 🍳 Off the clock
 
-I'm an exceptionally talented cook, a LEGO artist, and an amateur photographer. I've been around the world five times with my family (and counting). I also keep [my wife's illustration portfolio](https://mckenzierose.studio) running. The drawings are all hers.
+I'm an exceptionally talented cook, a LEGO artist, and an amateur photographer. I've been around the world five times with my family (and counting). I also keep [my wife's illustration portfolio](https://mckenzierose.studio) running. The illustrations are all hers.
 
-Recently on the blog: [Separate is Not Equal](https://kylewest.dev/blog/a11y/separate-is-not-equal) · [Potato Code](https://kylewest.dev/blog/code/potato-code) · [On food and time-travel](https://kylewest.dev/blog/food/oft/ch1-connection) · [LEGO® Seaside Scene](https://kylewest.dev/blog/moc/minimalist-seaside-scene)
+My favorite blog entries: [Separate is Not Equal](https://kylewest.dev/blog/a11y/separate-is-not-equal) · [On food and time-travel](https://kylewest.dev/blog/food/oft/ch1-connection)
 
 ---
 
