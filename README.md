@@ -1,5 +1,5 @@
 <a href="https://kylewest.dev">
-  <img src="./assets/banner.svg" alt="Kyle West, in glowing green letters above a moon-lander game. Spend time with people. Learn new perspectives. Create inclusive experiences." width="100%">
+  <img src="./assets/banner-v2-jitter.svg" alt="Kyle West, in glowing green letters above a moon-lander game. Spend time with people. Learn new perspectives. Create inclusive experiences." width="100%">
 </a>
 
 <p align="center">
