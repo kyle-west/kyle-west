@@ -27,7 +27,7 @@ I'm a Computer Scientist who builds web interfaces that are **understandable, ac
 | **React Summit**<br><sub>Amsterdam · 2025</sub> | **My heart is in the right place, but the DOM isn't**<br><sub>Real-world horror stories of accessibility gone wrong.</sub> | [Watch](https://kylewest.dev/talk/rs25) · [Slides](https://kylewest.dev/slides/rs25) |
 | **Meetups & more** | Talks on the web platform, accessibility, and dev tooling | [Browse all →](https://slides.kylewest.dev) |
 
-## 🛠️ Things I've built
+## 🛠️ Random fun things I've built
 
 <table>
   <tr>
